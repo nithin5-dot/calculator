@@ -79,6 +79,3 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
 
-## RESULT
-
-Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
